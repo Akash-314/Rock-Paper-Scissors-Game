@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+html body {
+    font-family: 'Poppins', sans-serif;
+    height: 100%;
+    width: 100%;
+    background-color: #e9c46a;
+}
+h1 {
+    color: white;
+    background-color: #2a9d8f;
+    height: 5rem;
+    line-height: 5rem;
+}
+#matches{
+    color: white;
+    background-color: #264653;
+    font-size: 2rem;
+    height: 5rem;
+    line-height: 10rem;
+    display: inline;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border-radius: 10px;
+}
+.game{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+.choice{
+    height: 200px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.choice:hover{
+    cursor:pointer;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.score-board {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    font-size: 2rem;
+    margin-top: 3rem;
+    color: #264653;
+}
+#user , #comp{
+    font-size: 4rem;
+}
+.msg-cont{
+    margin-top: 5rem;
+}
+#msg{
+    background-color: #264653;
+    color: white;
+    display: inline;
+    margin-top: 2rem;
+    font-size: 2rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
